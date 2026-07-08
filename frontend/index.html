@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InterviewPrep AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="bg1"></div>
+    <div class="bg2"></div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-robot"></i>
+
+            <span>InterviewPrep AI</span>
+
+        </div>
+
+        <ul>
+
+            <li>Home</li>
+
+            <li>Features</li>
+
+            <li>About</li>
+
+            <li>Contact</li>
+
+        </ul>
+
+        <button id="themeBtn">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+    </nav>
+
+    <!-- ================= HOME SCREEN ================= -->
+
+    <section id="homeScreen">
+
+        <div class="hero">
+
+            <div class="hero-left">
+
+                <div class="badge">
+
+                    🚀 Powered by Azure OpenAI GPT-5
+
+                </div>
+
+                <h1>
+
+                    Ace Your Next
+
+                    <span>Technical Interview</span>
+
+                    with AI
+
+                </h1>
+
+                <p>
+
+                    Practice real interviews,
+
+                    receive instant AI feedback,
+
+                    track your performance,
+
+                    and land your dream job.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button id="goSetup">
+
+                        Start Interview
+
+                    </button>
+
+                    <button class="secondary">
+
+                        Learn More
+
+                    </button>
+
+                </div>
+
+                <div class="stats">
+
+                    <div class="stat">
+
+                        <h2>10K+</h2>
+
+                        <p>Practice Sessions</p>
+
+                    </div>
+
+                    <div class="stat">
+
+                        <h2>95%</h2>
+
+                        <p>Success Rate</p>
+
+                    </div>
+
+                    <div class="stat">
+
+                        <h2>24/7</h2>
+
+                        <p>AI Available</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-right">
+
+                <div class="robot-card">
+
+                    <div class="robot">
+
+                        🤖
+
+                    </div>
+
+                    <h2>
+
+                        AI Interview Coach
+
+                    </h2>
+
+                    <p>
+
+                        Your personal interviewer
+
+                        powered by Azure OpenAI.
+
+                    </p>
+
+                    <div class="floating">
+
+                        💬 Tell me about yourself...
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SETUP SCREEN ================= -->
+
+    <section id="setupScreen" class="hidden">
+
+        <div class="setup-container">
+
+            <div class="setup-left">
+
+                <h1>
+
+                    Start Mock Interview
+
+                </h1>
+
+                <p>
+
+                    Fill the interview details.
+
+                    AI will generate
+
+                    personalized interview questions.
+
+                </p>
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-brain"></i>
+
+                    <span>AI Generated Questions</span>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    <span>Performance Tracking</span>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-file-pdf"></i>
+
+                    <span>PDF Report</span>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-microphone"></i>
+
+                    <span>Voice Interview</span>
+
+                </div>
+
+            </div>
+
+            <div class="setup-card">
+
+                <h2>
+
+                    Interview Setup
+
+                </h2>
+
+                <div class="inputBox">
+
+                    <label>
+
+                        💼 Job Role
+
+                    </label>
+
+                    <input type="text" id="role" placeholder="Software Engineer">
+
+                </div>
+
+                <div class="inputBox">
+
+                    <label>
+
+                        🏢 Company
+
+                    </label>
+
+                    <select id="company">
+
+                        <option>IBM</option>
+
+                        <option>Microsoft</option>
+
+                        <option>Google</option>
+
+                        <option>Amazon</option>
+
+                        <option>Accenture</option>
+
+                        <option>TCS</option>
+
+                        <option>Infosys</option>
+
+                        <option>Capgemini</option>
+
+                    </select>
+
+                </div>
+
+                <div class="inputBox">
+
+                    <label>
+
+                        📈 Difficulty
+
+                    </label>
+
+                    <select id="difficulty">
+
+                        <option>Beginner</option>
+
+                        <option selected>
+
+                            Intermediate
+
+                        </option>
+
+                        <option>
+
+                            Advanced
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="inputBox">
+
+                    <label>
+
+                        ❓ Questions
+
+                    </label>
+
+                    <select id="questions">
+
+                        <option>5</option>
+
+                        <option selected>
+
+                            10
+
+                        </option>
+
+                        <option>15</option>
+
+                        <option>20</option>
+
+                    </select>
+
+                </div>
+
+                <button id="startInterview">
+
+                    🚀 Start Interview
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= INTERVIEW SCREEN ================= -->
+
+    <section id="interviewScreen" class="hidden">
+        <div class="interview-container">
+        
+            <!-- Left Panel -->
+        
+            <div class="interview-left">
+        
+                <div class="progress-card">
+        
+                    <div class="progress-header">
+        
+                        <h3>Interview Progress</h3>
+        
+                        <span id="questionCounter">
+        
+                            1 / 10
+        
+                        </span>
+        
+                    </div>
+        
+                    <div class="progress-bar">
+        
+                        <div id="progressFill"></div>
+        
+                    </div>
+        
+                </div>
+        
+                <div class="tips-card">
+        
+                    <h3>
+        
+                        💡 AI Tips
+        
+                    </h3>
+        
+                    <ul>
+        
+                        <li>Speak confidently.</li>
+        
+                        <li>Use STAR Method.</li>
+        
+                        <li>Give real examples.</li>
+        
+                        <li>Mention measurable achievements.</li>
+        
+                    </ul>
+        
+                </div>
+        
+            </div>
+        
+        
+            <!-- Main Interview Area -->
+        
+            <div class="interview-main">
+        
+                <div class="chat-card">
+        
+                    <div class="ai-header">
+        
+                        <div class="avatar">
+        
+                            🤖
+        
+                        </div>
+        
+                        <div>
+        
+                            <h2>
+        
+                                AI Interviewer
+        
+                            </h2>
+        
+                            <p>
+        
+                                Azure OpenAI GPT-5
+        
+                            </p>
+        
+                        </div>
+        
+                    </div>
+        
+                    <div id="questionCard">
+        
+                        <h3>
+        
+                            Question
+        
+                        </h3>
+        
+                        <p id="question">
+        
+                            Click Start Interview to begin.
+        
+                        </p>
+        
+                    </div>
+        
+                </div>
+        
+        
+                <div class="answer-card">
+        
+                    <label>
+        
+                        👤 Your Answer
+        
+                    </label>
+        
+                    <textarea id="answer" placeholder="Type your answer here...">
+        
+                    </textarea>
+        
+                    <div class="action-buttons">
+        
+                        <button id="voiceBtn">
+        
+                            🎤 Voice
+        
+                        </button>
+        
+                        <button id="submitBtn">
+        
+                            Submit Answer →
+        
+                        </button>
+        
+                    </div>
+        
+                </div>
+        
+        
+                <!-- AI Thinking Loader -->
+        
+                <div id="loader" class="hidden">
+        
+                    <div class="loader-card">
+        
+                        <div class="spinner"></div>
+        
+                        <h3>
+        
+                            AI is evaluating your answer...
+        
+                        </h3>
+        
+                        <p>
+        
+                            Please wait while GPT analyzes your response.
+        
+                        </p>
+        
+                    </div>
+        
+                </div>
+        
+            </div>
+        
+        </div>
+        
+        </section>
+        
+        
+        <!-- ================= FEEDBACK MODAL ================= -->
+        
+        <div id="feedbackModal" class="hidden">
+        
+            <div class="modal">
+        
+                <div class="modal-header">
+        
+                    <h1>
+        
+                        ⭐ Excellent!
+        
+                    </h1>
+        
+                </div>
+        
+                <div class="score-circle">
+        
+                    <h2 id="overallScore">
+        
+                        9
+        
+                    </h2>
+        
+                    <p>
+        
+                        Overall
+        
+                    </p>
+        
+                </div>
+        
+                <div class="skill">
+        
+                    <h4>
+        
+                        Communication
+        
+                    </h4>
+        
+                    <div class="bar">
+        
+                        <div id="communicationBar" class="fill">
+        
+                        </div>
+        
+                    </div>
+        
+                </div>
+        
+                <div class="skill">
+        
+                    <h4>
+        
+                        Technical
+        
+                    </h4>
+        
+                    <div class="bar">
+        
+                        <div id="technicalBar" class="fill">
+        
+                        </div>
+        
+                    </div>
+        
+                </div>
+        
+                <div class="skill">
+        
+                    <h4>
+        
+                        Confidence
+        
+                    </h4>
+        
+                    <div class="bar">
+        
+                        <div id="confidenceBar" class="fill">
+        
+                        </div>
+        
+                    </div>
+        
+                </div>
+        
+                <div class="feedback">
+        
+                    <p id="feedbackText">
+        
+                    </p>
+        
+                </div>
+        
+                <button id="nextQuestion">
+        
+                    Next Question →
+        
+                </button>
+        
+            </div>
+        
+        </div>
+        
+        
+        <!-- ================= RESULT SCREEN ================= -->
+        
+        <section id="resultScreen" class="hidden">
+        <div class="result-container">
+        
+            <div class="result-header">
+        
+                <div class="trophy">
+        
+                    🏆
+        
+                </div>
+        
+                <h1>
+        
+                    Interview Completed
+        
+                </h1>
+        
+                <p>
+        
+                    Congratulations! Here is your AI Interview Report.
+        
+                </p>
+        
+            </div>
+        
+        
+            <div class="overall-card">
+        
+                <div class="circle-score">
+        
+                    <h1 id="finalScore">
+        
+                        92%
+        
+                    </h1>
+        
+                </div>
+        
+                <div class="overall-details">
+        
+                    <h2>
+        
+                        Overall Performance
+        
+                    </h2>
+        
+                    <p>
+        
+                        Great job! Keep practicing to improve even further.
+        
+                    </p>
+        
+                </div>
+        
+            </div>
+        
+        
+            <div class="analytics-grid">
+        
+                <div class="analytics-card">
+        
+                    <h3>
+        
+                        Questions Attempted
+        
+                    </h3>
+        
+                    <h2 id="attemptedQuestions">
+        
+                        10
+        
+                    </h2>
+        
+                </div>
+        
+                <div class="analytics-card">
+        
+                    <h3>
+        
+                        Average Score
+        
+                    </h3>
+        
+                    <h2 id="averageScore">
+        
+                        9.2
+        
+                    </h2>
+        
+                </div>
+        
+                <div class="analytics-card">
+        
+                    <h3>
+        
+                        Communication
+        
+                    </h3>
+        
+                    <h2 id="communicationAvg">
+        
+                        9.1
+        
+                    </h2>
+        
+                </div>
+        
+                <div class="analytics-card">
+        
+                    <h3>
+        
+                        Technical
+        
+                    </h3>
+        
+                    <h2 id="technicalAvg">
+        
+                        9.3
+        
+                    </h2>
+        
+                </div>
+        
+            </div>
+        
+        
+            <div class="result-grid">
+        
+                <div class="strength-card">
+        
+                    <h2>
+        
+                        💪 Strengths
+        
+                    </h2>
+        
+                    <ul id="strengthList">
+        
+                        <li>Java</li>
+        
+                        <li>Python</li>
+        
+                        <li>Problem Solving</li>
+        
+                    </ul>
+        
+                </div>
+        
+                <div class="improvement-card">
+        
+                    <h2>
+        
+                        📈 Improvements
+        
+                    </h2>
+        
+                    <ul id="improvementList">
+        
+                        <li>System Design</li>
+        
+                        <li>Behavioral Questions</li>
+        
+                    </ul>
+        
+                </div>
+        
+            </div>
+        
+        
+            <div class="action-area">
+        
+                <button id="downloadReport">
+        
+                    📄 Download PDF Report
+        
+                </button>
+        
+                <button id="restartInterview">
+        
+                    🔄 Practice Again
+        
+                </button>
+        
+            </div>
+        
+        </div>
+        
+        </section>
+        
+        
+        <footer>
+        
+            <div class="footer-content">
+        
+                <h2>
+        
+                    🤖 InterviewPrep AI
+        
+                </h2>
+        
+                <p>
+        
+                    Powered by Azure OpenAI • FastAPI • HTML • CSS • JavaScript
+        
+                </p>
+        
+                <div class="footer-icons">
+        
+                    <i class="fa-brands fa-github"></i>
+        
+                    <i class="fa-brands fa-linkedin"></i>
+        
+                    <i class="fa-solid fa-envelope"></i>
+        
+                </div>
+        
+                <p class="copyright">
+        
+                    © 2026 InterviewPrep AI. All Rights Reserved.
+        
+                </p>
+        
+            </div>
+        
+        </footer>
+        
+        <script src="script.js"></script>
+        
+        </body>
+        
+        </html>
